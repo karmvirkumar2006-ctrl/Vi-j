@@ -1,0 +1,6 @@
+{
+  "name": "Water Sort Puzzle",
+  "description": "An advanced, highly polished mobile water sort puzzle game featuring fluid animations, theme customizations, daily rewards, powerups, and diverse game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
